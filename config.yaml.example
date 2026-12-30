@@ -1,0 +1,14 @@
+# Settings for audacity-mcp.
+#
+# This file is the committed example. Your own copy is config.yaml (ignored by git):
+#   python scripts/audacity_link.py --connect   offers to create it
+# A command-line flag overrides a setting for that one run.
+
+# Full path of Audacity.exe, or of the folder it is in.
+# Empty: a running Audacity is used, otherwise the usual install folders are searched.
+# Use / or single quotes around a path with \ (double quotes would change the \).
+#   audacity_path: 'D:/Apps/Audacity/Audacity.exe'
+audacity_path: ''
+
+# Seconds to wait for the connection, and for each answer.
+timeout: 5
