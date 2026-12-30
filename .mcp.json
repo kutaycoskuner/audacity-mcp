@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "audacity": {
+      "command": "uv",
+      "args": ["run", "--directory", "${CLAUDE_PROJECT_DIR:-.}", "python", "scripts/server.py"],
+      "env": {
+        "UV_PROJECT_ENVIRONMENT": "${LOCALAPPDATA}\\audacity-mcp\\.venv"
+      }
+    }
+  }
+}

@@ -9,6 +9,10 @@ mcp for audacity
         - [Set the path](docs/01-prepare-audacity.md#set-the-path)
         - [Switch it off again](docs/01-prepare-audacity.md#switch-it-off-again)
         - [Problems](docs/01-prepare-audacity.md#problems)
+    - [02 MCP server](docs/02-mcp-server.md): install the packages and connect the server to Claude Code
+        - [Steps](docs/02-mcp-server.md#steps)
+        - [Tools](docs/02-mcp-server.md#tools)
+        - [Problems](docs/02-mcp-server.md#problems)
 
 ## Settings
 
